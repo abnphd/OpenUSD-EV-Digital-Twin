@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "OpenUSD-Thailand: Seed-Based EV Digital Twin & Battery Degradation Simulator"
+message: "If you reference this technical documentation, RTX visual benchmarks, or simulation datasets, please cite this work as follows."
+type: dataset
+authors:
+  - name: "Bhumi"
+date-released: "2026-12-12"
+version: "1.0.0"
+license: CC-BY-NC-4.0
+keywords:
+  - electric vehicle digital twin
+  - deterministic seed simulation
+  - sodium-ion battery degradation
+  - OpenUSD
+  - NVIDIA Omniverse
+  - tropical driving telemetry
+  - traffic simulation
+abstract: >-
+  Technical documentation, live NVIDIA Omniverse Kit RTX path-traced visual
+  outputs, three-page electrochemical telemetry panels, and curated 1 Hz and
+  factorial simulation datasets for a deterministic seed-based electric vehicle
+  digital twin operating on a 20.66 km Thailand road network with a coupled
+  96S60P sodium-ion traction battery and degradation model.

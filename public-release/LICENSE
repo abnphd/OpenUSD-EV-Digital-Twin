@@ -1,0 +1,45 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+==========================================================================
+
+Copyright (c) 2026 Bhumi
+
+Scope of This License
+---------------------
+
+This repository distributes **technical documentation, rendered NVIDIA Omniverse
+RTX visual outputs, telemetry dashboard panels, and curated simulation benchmark
+datasets** only. Source code, vehicle/traffic/battery simulation solvers, OpenUSD
+scene graphs, and third-party 3D assets are **not** distributed in this
+repository and remain All Rights Reserved.
+
+1. Documentation, Figures, and Benchmark Datasets (CC BY-NC 4.0)
+   Unless otherwise noted in ATTRIBUTION.md, all text, diagrams, telemetry
+   panels, and CSV datasets in this repository are licensed under the Creative
+   Commons Attribution-NonCommercial 4.0 International License.
+
+   You are free to:
+   - Share: copy and redistribute the material in any medium or format.
+   - Adapt: remix, transform, and build upon the material for non-commercial
+     research, review, and academic reference.
+
+   Under the following terms:
+   - Attribution: You must give appropriate credit, cite the work (see
+     CITATION.cff), provide a link to the license, and indicate if changes
+     were made.
+   - NonCommercial: You may not use the material for commercial purposes
+     without prior written permission from the copyright holder.
+   - No additional restrictions: You may not apply legal terms or technological
+     measures that legally restrict others from doing anything the license
+     permits.
+
+   Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+2. Proprietary Software, Models, and Scene Assets (All Rights Reserved)
+   All underlying simulation code, OpenUSD stage layers, traffic controllers,
+   electrochemical aging modules, and Omniverse runtime scripts referenced in
+   the documentation are proprietary and are not licensed under CC BY-NC 4.0.
+
+3. Third-Party Visual Assets
+   Rendered images depicting third-party 3D models remain subject to the
+   respective upstream licenses and attribution terms listed in ATTRIBUTION.md.
+   No third-party 3D mesh, texture, or scene file is redistributed here.
